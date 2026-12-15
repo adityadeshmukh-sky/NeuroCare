@@ -1,0 +1,208 @@
+{
+  "sourceMode": "simulated",
+  "lastFleetCheck": "10:50:00",
+  "calibratedNodes": {},
+  "patients": {
+    "NC-0402": {
+      "id": "NC-0402",
+      "name": "Elena Rostova",
+      "room": "Rm 402",
+      "roomFull": "Room 402",
+      "condition": "ALS",
+      "conditionFull": "Amyotrophic Lateral Sclerosis (ALS)",
+      "nodeId": "SIM-ESP32-0402",
+      "status": "alert",
+      "statusLabel": "Alert",
+      "pattern": "Double-Blink",
+      "confidence": "96.4% confidence",
+      "patternNote": ">120 µV sustained 350 ms",
+      "impedance": "4.2 kΩ",
+      "snr": "SNR 18.4 dB",
+      "contactNote": "Dry Ag/AgCl contact nominal",
+      "latency": "38 ms",
+      "hr": "HR 82 bpm",
+      "battery": 92,
+      "rssi": -52,
+      "hasAlert": true,
+      "alertText": "<strong>Emergency Signal Detected:</strong> Elena Rostova (Rm 402) triggered intentional double-blink pattern (96.4% confidence).",
+      "bands": {
+        "alpha": 38,
+        "beta": 44,
+        "theta": 18
+      }
+    },
+    "NC-0408": {
+      "id": "NC-0408",
+      "name": "Marcus Vance",
+      "room": "Rm 408",
+      "roomFull": "Room 408",
+      "condition": "C4 Injury",
+      "conditionFull": "C4 Spinal Cord Injury",
+      "nodeId": "SIM-ESP32-0408",
+      "status": "calibrating",
+      "statusLabel": "Calibrating",
+      "pattern": "Calibration Drift",
+      "confidence": "74.1% confidence",
+      "patternNote": "C3 contact impedance elevated",
+      "impedance": "14.8 kΩ",
+      "snr": "SNR 13.2 dB",
+      "contactNote": "Reseating C3 dry electrode recommended",
+      "latency": "44 ms",
+      "hr": "HR 76 bpm",
+      "battery": 78,
+      "rssi": -59,
+      "hasAlert": false,
+      "alertText": "",
+      "bands": {
+        "alpha": 31,
+        "beta": 39,
+        "theta": 30
+      }
+    },
+    "NC-0415": {
+      "id": "NC-0415",
+      "name": "Priya Nair",
+      "room": "Rm 415",
+      "roomFull": "Room 415",
+      "condition": "Locked-In",
+      "conditionFull": "Locked-In Syndrome",
+      "nodeId": "SIM-ESP32-0415",
+      "status": "stable",
+      "statusLabel": "Stable",
+      "pattern": "Alpha Baseline",
+      "confidence": "98.1% confidence",
+      "patternNote": "Nominal resting frontal rhythm",
+      "impedance": "3.6 kΩ",
+      "snr": "SNR 20.1 dB",
+      "contactNote": "Dry Ag/AgCl contact nominal",
+      "latency": "31 ms",
+      "hr": "HR 69 bpm",
+      "battery": 86,
+      "rssi": -49,
+      "hasAlert": false,
+      "alertText": "",
+      "bands": {
+        "alpha": 46,
+        "beta": 36,
+        "theta": 18
+      }
+    },
+    "NC-0419": {
+      "id": "NC-0419",
+      "name": "David Chen",
+      "room": "Rm 419",
+      "roomFull": "Room 419",
+      "condition": "Post-Stroke",
+      "conditionFull": "Post-Stroke Rehab",
+      "nodeId": "SIM-ESP32-0419",
+      "status": "stable",
+      "statusLabel": "Stable",
+      "pattern": "Alpha Baseline",
+      "confidence": "95.8% confidence",
+      "patternNote": "Nominal resting frontal rhythm",
+      "impedance": "4.9 kΩ",
+      "snr": "SNR 17.9 dB",
+      "contactNote": "Dry Ag/AgCl contact nominal",
+      "latency": "35 ms",
+      "hr": "HR 72 bpm",
+      "battery": 95,
+      "rssi": -56,
+      "hasAlert": false,
+      "alertText": "",
+      "bands": {
+        "alpha": 41,
+        "beta": 37,
+        "theta": 22
+      }
+    }
+  },
+  "alerts": [
+    {
+      "id": "ALT-901",
+      "patientId": "NC-0402",
+      "patientName": "Elena Rostova",
+      "room": "Rm 402",
+      "title": "Intentional Double-Blink",
+      "severity": "critical",
+      "timestamp": "10:54:12",
+      "detail": "FP1/FP2 amplitude 142 µV (Simulated). Caregiver attention requested.",
+      "acked": false,
+      "ackBy": null,
+      "ackTime": null
+    },
+    {
+      "id": "ALT-899",
+      "patientId": "NC-0408",
+      "patientName": "Marcus Vance",
+      "room": "Rm 408",
+      "title": "Electrode Drift Warning",
+      "severity": "warning",
+      "timestamp": "10:49:05",
+      "detail": "C3 impedance rose to 14.8 kΩ during calibration.",
+      "acked": false,
+      "ackBy": null,
+      "ackTime": null
+    },
+    {
+      "id": "ALT-894",
+      "patientId": "NC-0415",
+      "patientName": "Priya Nair",
+      "room": "Rm 415",
+      "title": "Comfort Check Request",
+      "severity": "info",
+      "timestamp": "09:18:40",
+      "detail": "Patient initiated scheduled comfort check via frontal blink.",
+      "acked": true,
+      "ackBy": "Nurse K. Patel",
+      "ackTime": "09:18:54"
+    }
+  ],
+  "responses": [
+    {
+      "sender": "Nurse K. Patel",
+      "patientId": "NC-0402",
+      "message": "Baseline verified",
+      "time": "10:32"
+    }
+  ],
+  "patientMessages": [
+    {
+      "sender": "Dr. Maya Lin",
+      "time": "10:55",
+      "text": "Monitoring active. Double-blink anytime if you need assistance.",
+      "isSystem": false
+    }
+  ],
+  "signalEvents": [
+    {
+      "time": "10:54:12",
+      "patient": "Elena Rostova (NC-0402)",
+      "source": "SIMULATED",
+      "pattern": "Intentional Double-Blink",
+      "confidence": "96.4%",
+      "peakUv": "142.0 µV",
+      "outcome": "Emergency Alert Sent",
+      "tone": "error"
+    },
+    {
+      "time": "10:49:05",
+      "patient": "Marcus Vance (NC-0408)",
+      "source": "SIMULATED",
+      "pattern": "EMG Jaw-Clench Artifact",
+      "confidence": "88.1%",
+      "peakUv": "118.4 µV",
+      "outcome": "Filtered (No Alert)",
+      "tone": "warning"
+    },
+    {
+      "time": "10:41:28",
+      "patient": "Priya Nair (NC-0415)",
+      "source": "SIMULATED",
+      "pattern": "Resting Alpha Baseline",
+      "confidence": "98.1%",
+      "peakUv": "33.6 µV",
+      "outcome": "Nominal",
+      "tone": "stable"
+    }
+  ]
+}
